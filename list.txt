@@ -1290,6 +1290,8 @@ iipdigital.usembassy.gov
 ||9bis.net
 ||9news.com.au
 !--------------------AA-------------------------
+||anntw.com
+||asiatimes.com
 ||aicu.cc
 ||livingatlas.arcgis.com
 ||basemaps.arcgis.com
@@ -1641,6 +1643,8 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||cdns.com.tw
+||cnews.com.tw
 ||cohere.com
 ||cnyes.com
 ||cmoney.tw
@@ -2256,6 +2260,7 @@ iipdigital.usembassy.gov
 ||fxcm-chinese.com
 ||f95zone.to
 !--------------------GG-------------------------
+||globalnewstv.com.tw
 ||greenbean.media
 ||gamma.app
 ||c.go-mpulse.net
@@ -2537,6 +2542,7 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||i-meihua.com
 ||itsacg.com
 ||ipac.global
 ||infosec.exchange
@@ -3229,6 +3235,7 @@ iipdigital.usembassy.gov
 ||ow.ly
 ||ozvoice.org
 !--------------------PP-------------------------
+||pinview.com.tw
 ||pulsehknews.com
 ||passiontimes.hk
 ||po-kaki-to.com
@@ -3791,6 +3798,9 @@ iipdigital.usembassy.gov
 ||syncback.com
 ||sotwe.com
 !--------------------TT-------------------------
+||taiwantimes.com.tw
+||technews.tw
+||taronews.tw
 ||thewitnesshk.com
 ||thestar.com
 ||thestandard.com.hk
